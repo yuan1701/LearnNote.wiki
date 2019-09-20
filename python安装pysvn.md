@@ -1,0 +1,1 @@
+1.在http://pysvn.tigris.org/servlets/ProjectDocumentList?folderID=1768下载对应版本，然后点击安装
